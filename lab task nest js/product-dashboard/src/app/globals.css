@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --card-bg: #ffffff;
+  --card-border: #d1d5db;
+  --card-text: #111827;
+  --card-padding: 16px;
+  --card-radius: 8px;
+  --card-title-size: 18px;
+  --card-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  background-color: #f9fafb;
+  color: #111827;
+}
