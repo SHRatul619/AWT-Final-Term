@@ -1,0 +1,38 @@
+export const studentsData = [
+  {
+    id: "240101",
+    name: "Tanvir Ahmed",
+    avatar: "TA",
+    major: "CSE",
+    gpa: 3.75,
+    credits: 90,
+    courses: ["Web Tech", "Algorithms", "DBMS"],
+  },
+  {
+    id: "240102",
+    name: "Nadia Rahman",
+    avatar: "NR",
+    major: "Software Engineering",
+    gpa: 3.88,
+    credits: 96,
+    courses: ["Software Design", "Web Tech", "Testing"],
+  },
+  {
+    id: "240103",
+    name: "Rafiul Islam",
+    avatar: "RI",
+    major: "Data Science",
+    gpa: 3.45,
+    credits: 78,
+    courses: ["Statistics", "Python", "Machine Learning"],
+  },
+  {
+    id: "240104",
+    name: "Farhana Kabir",
+    avatar: "FK",
+    major: "CSE",
+    gpa: 3.62,
+    credits: 84,
+    courses: ["Networking", "OS", "Compiler Design"],
+  },
+];
